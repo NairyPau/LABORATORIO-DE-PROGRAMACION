@@ -19,7 +19,13 @@ git add  NOM_DEL_ARCHIVO
 <!-- para agregar todos los archivos -->
 git add . 
 
+<!-- descripcion del commit -->
+git commit -m "Descripcion del commit"
+
+
 <!-- ver los comit realizados -->
 git log
 
-<!-- para salir de la letra >
+<!-- para salir de la letra -->
+Apretar la letra Q
+
